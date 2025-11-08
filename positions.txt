@@ -1,0 +1,26 @@
+=============================================================
+                      POSITIONS DATABASE                     
+=============================================================
+FIELD                | INFORMATION
+-------------------------------------------------------------
+Position Name:        | Department Chairperson
+Monthly Salary:       | P60000.00
+-------------------------------------------------------------
+Position Name:        | Program Head
+Monthly Salary:       | P45000.00
+-------------------------------------------------------------
+Position Name:        | Programmer / Developer
+Monthly Salary:       | P40000.00
+-------------------------------------------------------------
+Position Name:        | Laboratory Technician
+Monthly Salary:       | P30000.00
+-------------------------------------------------------------
+Position Name:        | MIS Staff
+Monthly Salary:       | P25000.00
+-------------------------------------------------------------
+Position Name:        | IT Support
+Monthly Salary:       | P20000.00
+-------------------------------------------------------------
+Position Name:        | Research Assistant
+Monthly Salary:       | P15000.00
+-------------------------------------------------------------
